@@ -24,4 +24,3 @@ python read_file.py
 
 ---
 
-✅ Initial commit - assignment ready for submission.
